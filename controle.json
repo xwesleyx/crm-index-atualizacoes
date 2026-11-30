@@ -1,6 +1,6 @@
 {
   "conteudo": {
-    "geradoEm": "2026-11-30T16:24:27.612Z",
+    "geradoEm": "2026-11-30T16:50:41.310Z",
     "contato": "(27) 99501-3060",
     "ativos": [
       "a91c669367b01b06dd7798b363a70d410ad93fc40df1bfcde8970a94b706e567",
@@ -8,27 +8,19 @@
       "59940f346ceac0055daa2c8a5f575196828003e85e0a5cba8901b13d3d21dcae"
     ],
     "versao": {
-      "numero": "1.80",
-      "titulo": "Acompanhar a atualização do sistema e Layout V2 do Atendimento mais arejado",
+      "numero": "1.81",
+      "titulo": "Abas mais visíveis e tour das novidades do Atendimento",
       "novidades": [
-        "Atualização do sistema com andamento na tela: depois de \"Atualizar agora\" (ou na atualização obrigatória), uma faixa no topo de todas as telas mostra cada etapa até terminar — solicitada, baixando (com a porcentagem e os MB), e a tela de instalação com as etapas Baixar, Instalar, Reiniciar e Pronto.",
-        "Durante o download o sistema continua funcionando normalmente; só sai do ar na hora de instalar.",
-        "Quando termina, a tela recarrega sozinha e avisa \"Sistema atualizado para a versão X\".",
-        "Se a atualização falhar, os administradores veem o motivo numa faixa vermelha (o sistema continua na versão anterior). Se o pedido ficar parado mais de 3 minutos sem o atualizador começar, a faixa avisa.",
-        "O botão \"Atualizar agora\" vira \"Atualização em andamento\" depois de clicado.",
-        "Atendimento — Layout V2: as colunas da lista de conversas e do painel do cliente agora podem ser arrastadas pela borda para aumentar ou diminuir. A largura fica salva neste navegador; duplo clique na borda volta ao padrão.",
-        "Atendimento — Layout V2: lista de conversas mais espaçada, com foto maior e a situação só em cor (sem as etiquetas com fundo).",
-        "Atendimento — Layout V2: o painel do cliente ficou dividido em cartões, cada um com ícone e cor próprios (Informações, Tarefas, Empresa, Relacionamento, Lead, Conversas anteriores, Histórico), e o contato aparece em destaque no topo.",
-        "Atendimento — Layout V2: cabeçalho da conversa mais enxuto — a situação e a prioridade (quando alta ou urgente) ficam embaixo do nome, e os botões de ação ficam agrupados à direita.",
-        "Atendimento — Layout V2: mensagens seguidas da mesma pessoa ficam agrupadas, com a hora só no último balão (nas outras, a hora aparece ao passar o mouse). O separador de dia mostra \"Hoje\" e \"Ontem\".",
-        "Atendimento: a lista de conversas mostra há quanto tempo o cliente espera uma resposta da equipe (\"aguardando há 12 min\") — cinza até 5 minutos, laranja até 15 e vermelho depois disso. Mensagens automáticas não contam como resposta."
+        "Abas mais visíveis em todas as telas que têm abas (Configurações, ficha do cliente, Agenda, Atendimento): ficam numa caixa com borda, e a aba aberta fica em azul.",
+        "Atendimento: o \"Layout V2\" fica separado das abas Conversas e Quadro, com destaque próprio quando está ligado.",
+        "Atendimento: o menu \"...\" da conversa não tem mais a opção Status — a situação muda sozinha conforme o atendimento, e encerrar continua no botão e no menu."
       ],
-      "instalador": "https://github.com/xwesleyx/crm-index-atualizacoes/releases/download/v1.80/CRMINDEX-Setup-1.80.exe",
-      "sha256": "6e25d17eace4915424cef65b6a50d778f1408ee8a8b1b854539404ffe9ea016f",
-      "tamanho": 94258238,
-      "forcar": true,
-      "publicadoEm": "2026-11-30T16:20:44.333Z"
+      "instalador": "https://github.com/xwesleyx/crm-index-atualizacoes/releases/download/v1.81/CRMINDEX-Setup-1.81.exe",
+      "sha256": "63e67b1874674be367c04271464b994b142f4b513922e12e0dd7b84fe89f50d3",
+      "tamanho": 94259764,
+      "forcar": false,
+      "publicadoEm": "2026-11-30T16:50:41.306Z"
     }
   },
-  "assinatura": "eRHIOx7MRe9GJdeLITiWj5C6DeUcmxRoW4A+mTNfyZSae8qyAtWGWSDvN0lGtqpyayZh5u+IzKk1sye8ghF/BQ=="
+  "assinatura": "BdixmsnfOu7REihyBUAIj9YAEUvf9lFGMP1Zj0KmM7x/ko8iqxLK0lwGFGlMV8VaRRVlMoLNH0+ARLvh8vfNCw=="
 }
