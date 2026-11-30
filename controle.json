@@ -1,6 +1,6 @@
 {
   "conteudo": {
-    "geradoEm": "2026-11-30T16:53:48.955Z",
+    "geradoEm": "2026-11-30T20:00:42.955Z",
     "contato": "(27) 99501-3060",
     "ativos": [
       "a91c669367b01b06dd7798b363a70d410ad93fc40df1bfcde8970a94b706e567",
@@ -8,19 +8,21 @@
       "59940f346ceac0055daa2c8a5f575196828003e85e0a5cba8901b13d3d21dcae"
     ],
     "versao": {
-      "numero": "1.81",
-      "titulo": "Abas mais visíveis e tour das novidades do Atendimento",
+      "numero": "1.82",
+      "titulo": "Chat da equipe",
       "novidades": [
-        "Abas mais visíveis em todas as telas que têm abas (Configurações, ficha do cliente, Agenda, Atendimento): ficam numa caixa com borda, e a aba aberta fica em azul.",
-        "Atendimento: o \"Layout V2\" fica separado das abas Conversas e Quadro, com destaque próprio quando está ligado.",
-        "Atendimento: o menu \"...\" da conversa não tem mais a opção Status — a situação muda sozinha conforme o atendimento, e encerrar continua no botão e no menu."
+        "Chat da equipe: novo ícone de balão no topo, ao lado do sino, para conversar com quem trabalha com você — mensagens privadas e grupos. O número vermelho mostra quantas mensagens novas você tem; o painel abre na lateral sem sair da tela em que você está, e também tem a tela cheia (Chat da equipe), com um botão para voltar ao painel pequeno na mesma conversa. As mensagens mostram a foto do perfil de quem mandou.",
+        "Grupos: qualquer pessoa cria um grupo, dá um nome, escolhe quem participa e, se quiser, coloca uma foto (sem foto fica o ícone de pessoas). Quem cria administra (troca ou tira a foto, muda o nome, adiciona e tira pessoas); qualquer um pode sair.",
+        "Fotos e arquivos de até 25 MB (dá para colar imagem com Ctrl+V) e citação de cliente, lead, oportunidade ou atendimento como um cartão clicável.",
+        "Lido e visto por: ✓✓ azul quando a pessoa leu; nos grupos, \"Visto por N\" embaixo da sua última mensagem.",
+        "Mensagem nova toca um som (dá para silenciar), mostra um aviso no canto da tela e o total aparece na aba do navegador. Aviso do Windows disponível onde a conexão é segura (https)."
       ],
-      "instalador": "https://github.com/xwesleyx/crm-index-atualizacoes/releases/download/v1.81/CRMINDEX-Setup-1.81.exe",
-      "sha256": "63e67b1874674be367c04271464b994b142f4b513922e12e0dd7b84fe89f50d3",
-      "tamanho": 94259764,
-      "forcar": true,
-      "publicadoEm": "2026-11-30T16:50:41.306Z"
+      "instalador": "https://github.com/xwesleyx/crm-index-atualizacoes/releases/download/v1.82/CRMINDEX-Setup-1.82.exe",
+      "sha256": "39ffd95f664306003370a18beba92d15d02ba333c077ccf347cafb41722f83c5",
+      "tamanho": 94273299,
+      "forcar": false,
+      "publicadoEm": "2026-11-30T20:00:42.944Z"
     }
   },
-  "assinatura": "sudtnut5FCi3+O5yPr1AKajpzjAy+uD5ePzzCuDeULGIa0oFq80uuDGY4EXDMicxosy/Ow63aFtvWsckcLBBAA=="
+  "assinatura": "c0pkeQQyrKTQQh3h0yr5U7Qs73RvZgXxkopIt0lni4Se1T1EYX7mikc3b6UnRFg5f6COmVx8kAAqInkRLgJQDw=="
 }
