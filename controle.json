@@ -1,6 +1,6 @@
 {
   "conteudo": {
-    "geradoEm": "2026-11-30T13:45:14.986Z",
+    "geradoEm": "2026-11-30T13:45:52.835Z",
     "contato": "(27) 99501-3060",
     "ativos": [
       "a91c669367b01b06dd7798b363a70d410ad93fc40df1bfcde8970a94b706e567",
@@ -30,9 +30,9 @@
       "instalador": "https://github.com/xwesleyx/crm-index-atualizacoes/releases/download/v1.79/CRMINDEX-Setup-1.79.exe",
       "sha256": "8abba064e874f19752d16809a02e99817a1adfeb85ca5ed33bcd22fe7db1c250",
       "tamanho": 94251562,
-      "forcar": false,
+      "forcar": true,
       "publicadoEm": "2026-11-30T13:45:14.979Z"
     }
   },
-  "assinatura": "99zTY3TW90rxzB7i42CCsxPnkfVCEzl6cf3hDyqo2QomJD9I86/ftV7n+omBMAuTWfvM7eQIghkMVPMhPq4SBg=="
+  "assinatura": "qovTf2g+SUwU/w4BD0V6m4o9ZtRJKVwgPAQLIC/lPX8jGSKaiczu1SVyvYxaMGKCJXPPnCCmIpd3tgkEy9hXBQ=="
 }
