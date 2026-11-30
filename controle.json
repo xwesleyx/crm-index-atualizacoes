@@ -1,6 +1,6 @@
 {
   "conteudo": {
-    "geradoEm": "2026-11-27T19:47:16.385Z",
+    "geradoEm": "2026-11-30T13:45:14.986Z",
     "contato": "(27) 99501-3060",
     "ativos": [
       "a91c669367b01b06dd7798b363a70d410ad93fc40df1bfcde8970a94b706e567",
@@ -8,18 +8,31 @@
       "59940f346ceac0055daa2c8a5f575196828003e85e0a5cba8901b13d3d21dcae"
     ],
     "versao": {
-      "numero": "1.78",
-      "titulo": "Consulta de CNPJ de empresa recém-aberta",
+      "numero": "1.79",
+      "titulo": "Busca global, Meu dia, Saúde da carteira e automações do Atendimento",
       "novidades": [
-        "Lupa do CNPJ e \"Buscar dados da Receita\": empresas abertas há poucos dias, que antes davam \"CNPJ não encontrado\", agora são encontradas. Quando as bases usadas até aqui (atualizadas pela Receita só uma vez por mês) não têm o CNPJ, o sistema consulta uma terceira base, atualizada em poucos dias.",
-        "Se mesmo assim o CNPJ não for encontrado, a mensagem explica que empresas muito novas podem ainda não ter sido divulgadas pela Receita e sugere preencher manualmente."
+        "Busca global: a barra do topo agora funciona. Clique nela ou aperte Ctrl+K em qualquer tela e encontre clientes, leads, oportunidades, empresas e contatos por nome, telefone, e-mail, CNPJ ou código (#12). Também abre telas pelo nome (\"agenda\", \"kanban\"). Cada pessoa só encontra o que o seu perfil pode ver.",
+        "Meu dia: o Dashboard começa com o que você tem para fazer agora — compromissos de hoje, tarefas atrasadas e leads sem retorno (retorno vencido ou mais de 7 dias sem interação).",
+        "Cartões do Dashboard clicáveis: Leads novos, Oportunidades, Pipeline, Vendido, Clientes ativos e Instalações abrem a lista já filtrada.",
+        "Instalações: novo filtro Prazo > Atrasadas.",
+        "Dashboard sem dados: no lugar de quatro gráficos vazios, um aviso com atalhos para cadastrar lead, prospectar por CNPJ e abrir o Kanban.",
+        "Saúde da carteira (Inteligência): cada cliente ativo ganha uma nota de 0 a 100 — Saudável, Atenção ou Risco — com os motivos (tempo sem visita ou WhatsApp, muitos atendimentos no mês, instalação atrasada, sem responsável).",
+        "Venda extra: escolha um produto, veja os clientes ativos que ainda não têm e crie as oportunidades no Kanban de uma vez.",
+        "Tabelas compactas: opção no menu do perfil para deixar as linhas das listas mais baixas.",
+        "Menu lateral com o mesmo ícone do atalho da área de trabalho, ao lado do nome INDEX.",
+        "Atendimento — Layout V2: nova opção ao lado de Conversas e Quadro. Tira os cartões de números do topo e a linha de descrição e dá mais espaço entre a lista, a conversa e o painel do cliente. Clicou, vira o padrão neste computador; clique de novo para voltar ao layout anterior.",
+        "Correção: respostas do Atendimento para números de outros países (Portugal, EUA, Argentina, Paraguai...) não chegavam — o sistema colocava o 55 do Brasil na frente do número. Também corrigido para números do DDD 55 (Santa Maria/RS).",
+        "Configurações > Atendimento > Automações (nova aba, ao lado de Mensagens automáticas). Tudo começa desligado:",
+        "Menu de triagem: o cliente que começa uma conversa recebe \"1 Suporte, 2 Comercial, 3 Financeiro\" e a resposta manda a conversa para a fila do setor — e para a pessoa escolhida, se houver. Resposta que não é uma opção recebe o menu de novo uma vez.",
+        "Pesquisa de satisfação: ao encerrar o atendimento o cliente recebe a pergunta e responde com uma nota de 1 a 5. A nota fica no atendimento encerrado (não abre conversa nova) e aparece no Relatório de Atendimentos, com média, quantos responderam e a coluna Nota.",
+        "Converter a conversa num clique: botão Converter no topo do chat com Criar lead, Criar tarefa e Criar chamado (tarefa de prioridade alta já com as últimas mensagens do cliente)."
       ],
-      "instalador": "https://github.com/xwesleyx/crm-index-atualizacoes/releases/download/v1.78/CRMINDEX-Setup-1.78.exe",
-      "sha256": "738fd0a7ea0531846d5198a16685116df2f58c9f6074020fcfbf4f67429257f8",
-      "tamanho": 88580798,
-      "forcar": true,
-      "publicadoEm": "2026-11-27T19:43:01.665Z"
+      "instalador": "https://github.com/xwesleyx/crm-index-atualizacoes/releases/download/v1.79/CRMINDEX-Setup-1.79.exe",
+      "sha256": "8abba064e874f19752d16809a02e99817a1adfeb85ca5ed33bcd22fe7db1c250",
+      "tamanho": 94251562,
+      "forcar": false,
+      "publicadoEm": "2026-11-30T13:45:14.979Z"
     }
   },
-  "assinatura": "5IvTK05FObxqWyNL/JPgbrBSU5Pkhs8BafpRoaO+JsgcfUn1zFAAoMod6ISsveGEfiXv2WuqjVgGE0Ydh32JCA=="
+  "assinatura": "99zTY3TW90rxzB7i42CCsxPnkfVCEzl6cf3hDyqo2QomJD9I86/ftV7n+omBMAuTWfvM7eQIghkMVPMhPq4SBg=="
 }
