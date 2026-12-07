@@ -1,6 +1,6 @@
 {
   "conteudo": {
-    "geradoEm": "2026-12-07T13:40:31.125Z",
+    "geradoEm": "2026-12-07T15:32:44.490Z",
     "contato": "(27) 99501-3060",
     "ativos": [
       "a91c669367b01b06dd7798b363a70d410ad93fc40df1bfcde8970a94b706e567",
@@ -8,26 +8,19 @@
       "59940f346ceac0055daa2c8a5f575196828003e85e0a5cba8901b13d3d21dcae"
     ],
     "versao": {
-      "numero": "1.85",
-      "titulo": "Visual azul em todas as telas e ordenação no funil",
+      "numero": "1.86",
+      "titulo": "Fundo da conversa mais limpo",
       "novidades": [
-        "v1.85: O visual novo do Atendimento agora vale para o sistema todo: azul-royal como cor principal, botões principais em degradê azul, abas com a opção ativa em azul sobre fundo azul-gelo, tabelas, filtros e cartões brancos com cantos arredondados e sombra suave.",
-        "v1.85: Toda tela de lista ganhou, ao lado do título, o ícone do menu num quadrado azul (o mesmo do Atendimento).",
-        "v1.85: Avisos de lista vazia (\"Nenhum cliente ainda\", etc.) agora aparecem num cartão, com o ícone em destaque.",
-        "v1.85: Atendimento: \"Ordenar por\" saiu do painel de status e foi para o botão de funil ao lado de \"Buscar conversa...\". Um ponto azul no funil avisa quando a ordem não é a padrão. Os status (Em atendimento, Aguardando cliente) ficam sempre à mostra.",
-        "v1.84: Menu lateral: agora numa coluna só, com o ícone e o nome lado a lado, dividido em seções (Principal, Operações e Gestão). A tela aberta fica numa pílula azul com um filete brilhante à esquerda; passar o mouse ilumina o item.",
-        "v1.84: Submenus abrem e fecham pela setinha ao lado do nome (os da tela atual já abrem sozinhos), com uma linha ligando cada subitem e um ponto azul no que está aberto.",
-        "v1.84: Novo campo \"Filtrar menu...\" no topo do menu: digite parte do nome de uma tela para achar rápido.",
-        "v1.84: Recolher menu deixa só os ícones (72px); pare o mouse num ícone para ver o nome.",
-        "v1.84: Cores: fundo em off-white frio, cartões brancos com bordas mais finas, chips em azul-gelo e destaques num degradê azul-royal. Topo da tela um pouco mais alto, com a busca (Ctrl K) mais larga.",
-        "v1.84: Atendimento: seletor Conversas/Quadro com pílula que desliza, botão \"Nova conversa\" em degradê azul, lista e conversa em cartões arredondados e o aviso \"Selecione uma conversa\" com ícone em destaque. Nada mudou no funcionamento."
+        "Atendimento: a área das mensagens ganhou um fundo próprio, minimalista — azul-acinzentado bem claro com pontinhos quase invisíveis (no tema escuro, um cinza escuro), para separar as mensagens do resto da tela sem chamar atenção.",
+        "As mensagens recebidas agora ficam em balões brancos (antes cinza) e todos os balões ganharam uma sombra leve, para destacar do fundo. As enviadas continuam em azul.",
+        "O nome de quem enviou e a hora, embaixo dos balões, ficaram mais nítidos: letra um pouco maior, cor mais escura e o nome em negrito."
       ],
-      "instalador": "https://github.com/xwesleyx/crm-index-atualizacoes/releases/download/v1.85/CRMINDEX-Setup-1.85.exe",
-      "sha256": "bb64cd30cc2f3c98a5fd5bac26d1111e6ac640e6fb702ec0dec68ba8e6eddae4",
-      "tamanho": 94290640,
+      "instalador": "https://github.com/xwesleyx/crm-index-atualizacoes/releases/download/v1.86/CRMINDEX-Setup-1.86.exe",
+      "sha256": "5d2e954419d0ba64a1e91d0192cd58bcfc0cbe1ed0848a5fbf03a0d77e131b68",
+      "tamanho": 94279506,
       "forcar": false,
-      "publicadoEm": "2026-12-07T13:40:31.124Z"
+      "publicadoEm": "2026-12-07T15:32:44.482Z"
     }
   },
-  "assinatura": "eCGinGumX2DORkCIXx2dfwHoUmOap0kRAXUYXZfDVt81rwfDkjkfdFNMjfWoMYVjzNpofkAvitNHWrnJGQFfDg=="
+  "assinatura": "4oRhY7noVqZK0mjspCx7vEMaeIPu/R+Sh4Jh62SHqrLI1rLtl9++ITN7+k/E3b8HYET8xSqmJytKXFcqNHydDg=="
 }
