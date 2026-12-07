@@ -1,6 +1,6 @@
 {
   "conteudo": {
-    "geradoEm": "2026-12-07T15:38:31.321Z",
+    "geradoEm": "2026-12-07T20:43:22.596Z",
     "contato": "(27) 99501-3060",
     "ativos": [
       "a91c669367b01b06dd7798b363a70d410ad93fc40df1bfcde8970a94b706e567",
@@ -8,19 +8,20 @@
       "59940f346ceac0055daa2c8a5f575196828003e85e0a5cba8901b13d3d21dcae"
     ],
     "versao": {
-      "numero": "1.86",
-      "titulo": "Fundo da conversa mais limpo",
+      "numero": "1.87",
+      "titulo": "App do CRM no celular",
       "novidades": [
-        "Atendimento: a área das mensagens ganhou um fundo próprio, minimalista — azul-acinzentado bem claro com pontinhos quase invisíveis (no tema escuro, um cinza escuro), para separar as mensagens do resto da tela sem chamar atenção.",
-        "As mensagens recebidas agora ficam em balões brancos (antes cinza) e todos os balões ganharam uma sombra leve, para destacar do fundo. As enviadas continuam em azul.",
-        "O nome de quem enviou e a hora, embaixo dos balões, ficaram mais nítidos: letra um pouco maior, cor mais escura e o nome em negrito."
+        "O CRM INDEX agora pode ser instalado no celular (Android e iPhone) como um app: fica com o ícone na tela inicial e abre em tela cheia, sem a barra do navegador. Não passa por loja e está sempre na versão mais nova.",
+        "Para instalar: no menu do seu perfil (a sua foto, no topo), toque em \"Instalar app no celular\" e siga os passos do seu aparelho. No Android aparece o botão \"Instalar agora\"; no iPhone, pelo Safari, é Compartilhar > Adicionar à Tela de Início.",
+        "O app completo precisa de um endereço com cadeado (https). Quem usa o CRM pelo endereço com IP e porta, na rede da empresa, vê o passo a passo para criar um atalho na tela inicial do celular (Android ou iPhone), que abre o CRM enquanto o celular estiver no Wi-Fi da empresa.",
+        "Se o app for aberto sem internet, aparece um aviso \"Sem conexão\" com o botão \"Tentar de novo\", no lugar da tela de erro do celular."
       ],
-      "instalador": "https://github.com/xwesleyx/crm-index-atualizacoes/releases/download/v1.86/CRMINDEX-Setup-1.86.exe",
-      "sha256": "5d2e954419d0ba64a1e91d0192cd58bcfc0cbe1ed0848a5fbf03a0d77e131b68",
-      "tamanho": 94279506,
+      "instalador": "https://github.com/xwesleyx/crm-index-atualizacoes/releases/download/v1.87/CRMINDEX-Setup-1.87.exe",
+      "sha256": "9770145e2120953a38d313a4d8eb8d20a054634532f257190db21f0d569dd2aa",
+      "tamanho": 94309084,
       "forcar": false,
-      "publicadoEm": "2026-12-07T15:38:31.320Z"
+      "publicadoEm": "2026-12-07T20:43:22.595Z"
     }
   },
-  "assinatura": "4JEYdcpr/11MZEf8vXd5ocHgQImJe03wwe4xiYCk4sePFIoL5xL2eAufTayoxP9UvPZJZvz5zlMayev+Uu+EAg=="
+  "assinatura": "TepOobOyhdxYMiLMJ3DgTEG97q8OGtQC69KE/B5evWWV1V2vO43aqWF4ulY6xTPjhojjhRTCxlKjY0GxfagJCA=="
 }
