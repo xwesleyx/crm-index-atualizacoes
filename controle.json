@@ -1,6 +1,6 @@
 {
   "conteudo": {
-    "geradoEm": "2026-12-07T13:40:23.303Z",
+    "geradoEm": "2026-12-07T13:40:31.125Z",
     "contato": "(27) 99501-3060",
     "ativos": [
       "a91c669367b01b06dd7798b363a70d410ad93fc40df1bfcde8970a94b706e567",
@@ -8,20 +8,26 @@
       "59940f346ceac0055daa2c8a5f575196828003e85e0a5cba8901b13d3d21dcae"
     ],
     "versao": {
-      "numero": "1.83",
-      "titulo": "Atendimento com o layout novo para todos",
+      "numero": "1.85",
+      "titulo": "Visual azul em todas as telas e ordenação no funil",
       "novidades": [
-        "Atendimento: o layout novo (antes \"Layout V2\") agora é o único — vale para todo mundo, sem precisar ligar. A opção \"Layout V2\" saiu do topo e o layout antigo foi retirado.",
-        "Saíram os cartões de números do topo da Central; os mesmos números continuam nos filtros da lista (Minhas, Não lidas, Novas e os status).",
-        "Continua tudo do layout novo: lista mais espaçada, painel do cliente em cartões coloridos, colunas com largura ajustável, cabeçalho da conversa enxuto e mensagens seguidas agrupadas.",
-        "Tour das novidades: agora abre sempre depois de atualizar, para todos os usuários (inclusive o do suporte), mostrando até as 3 últimas versões que a pessoa ainda não viu. Quando a novidade é de outra tela, o balão aparece no centro em vez de ser pulado."
+        "v1.85: O visual novo do Atendimento agora vale para o sistema todo: azul-royal como cor principal, botões principais em degradê azul, abas com a opção ativa em azul sobre fundo azul-gelo, tabelas, filtros e cartões brancos com cantos arredondados e sombra suave.",
+        "v1.85: Toda tela de lista ganhou, ao lado do título, o ícone do menu num quadrado azul (o mesmo do Atendimento).",
+        "v1.85: Avisos de lista vazia (\"Nenhum cliente ainda\", etc.) agora aparecem num cartão, com o ícone em destaque.",
+        "v1.85: Atendimento: \"Ordenar por\" saiu do painel de status e foi para o botão de funil ao lado de \"Buscar conversa...\". Um ponto azul no funil avisa quando a ordem não é a padrão. Os status (Em atendimento, Aguardando cliente) ficam sempre à mostra.",
+        "v1.84: Menu lateral: agora numa coluna só, com o ícone e o nome lado a lado, dividido em seções (Principal, Operações e Gestão). A tela aberta fica numa pílula azul com um filete brilhante à esquerda; passar o mouse ilumina o item.",
+        "v1.84: Submenus abrem e fecham pela setinha ao lado do nome (os da tela atual já abrem sozinhos), com uma linha ligando cada subitem e um ponto azul no que está aberto.",
+        "v1.84: Novo campo \"Filtrar menu...\" no topo do menu: digite parte do nome de uma tela para achar rápido.",
+        "v1.84: Recolher menu deixa só os ícones (72px); pare o mouse num ícone para ver o nome.",
+        "v1.84: Cores: fundo em off-white frio, cartões brancos com bordas mais finas, chips em azul-gelo e destaques num degradê azul-royal. Topo da tela um pouco mais alto, com a busca (Ctrl K) mais larga.",
+        "v1.84: Atendimento: seletor Conversas/Quadro com pílula que desliza, botão \"Nova conversa\" em degradê azul, lista e conversa em cartões arredondados e o aviso \"Selecione uma conversa\" com ícone em destaque. Nada mudou no funcionamento."
       ],
-      "instalador": "https://github.com/xwesleyx/crm-index-atualizacoes/releases/download/v1.83/CRMINDEX-Setup-1.83.exe",
-      "sha256": "2a975f3176c22b76750466d2ba977954143f84eea833e59db8d181bb1b20ad63",
-      "tamanho": 94269036,
+      "instalador": "https://github.com/xwesleyx/crm-index-atualizacoes/releases/download/v1.85/CRMINDEX-Setup-1.85.exe",
+      "sha256": "bb64cd30cc2f3c98a5fd5bac26d1111e6ac640e6fb702ec0dec68ba8e6eddae4",
+      "tamanho": 94290640,
       "forcar": false,
-      "publicadoEm": "2026-11-30T20:49:13.261Z"
+      "publicadoEm": "2026-12-07T13:40:31.124Z"
     }
   },
-  "assinatura": "9vUran2ImxaMBcklMLtMjdhO7n51pibVnvORr8gMv2tn/CAwvpI0VMDZszEulODFftIKnu7e0uVNXg4igik0DA=="
+  "assinatura": "eCGinGumX2DORkCIXx2dfwHoUmOap0kRAXUYXZfDVt81rwfDkjkfdFNMjfWoMYVjzNpofkAvitNHWrnJGQFfDg=="
 }
