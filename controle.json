@@ -1,6 +1,6 @@
 {
   "conteudo": {
-    "geradoEm": "2026-12-07T15:32:44.490Z",
+    "geradoEm": "2026-12-07T15:38:31.321Z",
     "contato": "(27) 99501-3060",
     "ativos": [
       "a91c669367b01b06dd7798b363a70d410ad93fc40df1bfcde8970a94b706e567",
@@ -19,8 +19,8 @@
       "sha256": "5d2e954419d0ba64a1e91d0192cd58bcfc0cbe1ed0848a5fbf03a0d77e131b68",
       "tamanho": 94279506,
       "forcar": false,
-      "publicadoEm": "2026-12-07T15:32:44.482Z"
+      "publicadoEm": "2026-12-07T15:38:31.320Z"
     }
   },
-  "assinatura": "4oRhY7noVqZK0mjspCx7vEMaeIPu/R+Sh4Jh62SHqrLI1rLtl9++ITN7+k/E3b8HYET8xSqmJytKXFcqNHydDg=="
+  "assinatura": "4JEYdcpr/11MZEf8vXd5ocHgQImJe03wwe4xiYCk4sePFIoL5xL2eAufTayoxP9UvPZJZvz5zlMayev+Uu+EAg=="
 }
