@@ -1,6 +1,6 @@
 {
   "conteudo": {
-    "geradoEm": "2026-12-08T14:04:45.212Z",
+    "geradoEm": "2026-12-08T19:39:13.796Z",
     "contato": "(27) 99501-3060",
     "ativos": [
       "a91c669367b01b06dd7798b363a70d410ad93fc40df1bfcde8970a94b706e567",
@@ -8,19 +8,20 @@
       "59940f346ceac0055daa2c8a5f575196828003e85e0a5cba8901b13d3d21dcae"
     ],
     "versao": {
-      "numero": "1.88",
-      "titulo": "Menu do celular mais suave",
+      "numero": "1.89",
+      "titulo": "Mensagens enviadas pelo celular no atendimento",
       "novidades": [
-        "No celular, o menu agora desliza suavemente para dentro da tela e o fundo escurece aos poucos (antes aparecia de uma vez). Ao fechar, faz o caminho de volta.",
-        "No celular, tocar num item do menu que tem opções (CRM, Clientes, Relatórios...) não leva mais direto para a primeira tela: o menu continua aberto e as opções aparecem logo abaixo. A tela só muda quando você toca na opção que quer. Itens sem opções (como Dashboard e Agenda) continuam abrindo direto.",
-        "Em todos os aparelhos, os submenus agora abrem e fecham com uma animação suave, em vez de surgirem de uma vez."
+        "Atendimento: o que a empresa mandar direto pelo WhatsApp do celular (ou pelo WhatsApp Web) para um cliente agora aparece também na conversa do CRM. Vale para texto, áudio, foto, vídeo, documento e figurinha.",
+        "Essas mensagens aparecem como enviadas, em azul, com o selo \"Pelo celular\" no topo do balão, para diferenciar do que foi mandado pelo CRM.",
+        "Só são registradas quando o cliente tem um atendimento em andamento. Sem atendimento aberto, nada acontece: o CRM não abre conversa e não manda nenhuma mensagem automática.",
+        "Assim como uma resposta pelo CRM, a mensagem do celular passa o atendimento para \"Aguardando cliente\"."
       ],
-      "instalador": "https://github.com/xwesleyx/crm-index-atualizacoes/releases/download/v1.88/CRMINDEX-Setup-1.88.exe",
-      "sha256": "f76444ff36b8c6d5be0890484f29270d9527376e64fdf42001f68c5767a3af3c",
-      "tamanho": 94333583,
-      "forcar": false,
-      "publicadoEm": "2026-12-08T14:04:45.210Z"
+      "instalador": "https://github.com/xwesleyx/crm-index-atualizacoes/releases/download/v1.89/CRMINDEX-Setup-1.89.exe",
+      "sha256": "bf5e04761f76b2e01b0269b85693765a701c25a4f968b321044f5c9c23e3ee74",
+      "tamanho": 94310786,
+      "forcar": true,
+      "publicadoEm": "2026-12-08T19:39:13.794Z"
     }
   },
-  "assinatura": "9IsniF+xii7KCOwdIVjvMt0fc7BoAQnQvGvLmPzhkpKDarSKtf09cZ8l0V8UYuSYJ9dFLNeUjxKvAngh8z9dDQ=="
+  "assinatura": "C/phLXrbf3SPOd9mV8HFiqUNyGY/nqjm+OovOYDfjBOFCFHf1ef+pTBI4tsBirNN66/SP7/LJ+Orir0AZ9ItCQ=="
 }
