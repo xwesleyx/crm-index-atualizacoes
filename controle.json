@@ -1,6 +1,6 @@
 {
   "conteudo": {
-    "geradoEm": "2026-12-07T20:44:37.819Z",
+    "geradoEm": "2026-12-08T14:04:45.212Z",
     "contato": "(27) 99501-3060",
     "ativos": [
       "a91c669367b01b06dd7798b363a70d410ad93fc40df1bfcde8970a94b706e567",
@@ -8,20 +8,19 @@
       "59940f346ceac0055daa2c8a5f575196828003e85e0a5cba8901b13d3d21dcae"
     ],
     "versao": {
-      "numero": "1.87",
-      "titulo": "App do CRM no celular",
+      "numero": "1.88",
+      "titulo": "Menu do celular mais suave",
       "novidades": [
-        "O CRM INDEX agora pode ser instalado no celular (Android e iPhone) como um app: fica com o ícone na tela inicial e abre em tela cheia, sem a barra do navegador. Não passa por loja e está sempre na versão mais nova.",
-        "Para instalar: no menu do seu perfil (a sua foto, no topo), toque em \"Instalar app no celular\" e siga os passos do seu aparelho. No Android aparece o botão \"Instalar agora\"; no iPhone, pelo Safari, é Compartilhar > Adicionar à Tela de Início.",
-        "O app completo precisa de um endereço com cadeado (https). Quem usa o CRM pelo endereço com IP e porta, na rede da empresa, vê o passo a passo para criar um atalho na tela inicial do celular (Android ou iPhone), que abre o CRM enquanto o celular estiver no Wi-Fi da empresa.",
-        "Se o app for aberto sem internet, aparece um aviso \"Sem conexão\" com o botão \"Tentar de novo\", no lugar da tela de erro do celular."
+        "No celular, o menu agora desliza suavemente para dentro da tela e o fundo escurece aos poucos (antes aparecia de uma vez). Ao fechar, faz o caminho de volta.",
+        "No celular, tocar num item do menu que tem opções (CRM, Clientes, Relatórios...) não leva mais direto para a primeira tela: o menu continua aberto e as opções aparecem logo abaixo. A tela só muda quando você toca na opção que quer. Itens sem opções (como Dashboard e Agenda) continuam abrindo direto.",
+        "Em todos os aparelhos, os submenus agora abrem e fecham com uma animação suave, em vez de surgirem de uma vez."
       ],
-      "instalador": "https://github.com/xwesleyx/crm-index-atualizacoes/releases/download/v1.87/CRMINDEX-Setup-1.87.exe",
-      "sha256": "9770145e2120953a38d313a4d8eb8d20a054634532f257190db21f0d569dd2aa",
-      "tamanho": 94309084,
+      "instalador": "https://github.com/xwesleyx/crm-index-atualizacoes/releases/download/v1.88/CRMINDEX-Setup-1.88.exe",
+      "sha256": "f76444ff36b8c6d5be0890484f29270d9527376e64fdf42001f68c5767a3af3c",
+      "tamanho": 94333583,
       "forcar": false,
-      "publicadoEm": "2026-12-07T20:44:37.818Z"
+      "publicadoEm": "2026-12-08T14:04:45.210Z"
     }
   },
-  "assinatura": "G6sMGqotjf7Uv+elEYqD7oYRCn3F/PvsK4lSkFgkRZdHJW3m/OY9Ss+FUPTQhfKbaTSPCL4e9ph5DxyBRPHfDA=="
+  "assinatura": "9IsniF+xii7KCOwdIVjvMt0fc7BoAQnQvGvLmPzhkpKDarSKtf09cZ8l0V8UYuSYJ9dFLNeUjxKvAngh8z9dDQ=="
 }
