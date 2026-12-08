@@ -1,6 +1,6 @@
 {
   "conteudo": {
-    "geradoEm": "2026-12-08T19:39:13.796Z",
+    "geradoEm": "2026-12-08T20:37:51.749Z",
     "contato": "(27) 99501-3060",
     "ativos": [
       "a91c669367b01b06dd7798b363a70d410ad93fc40df1bfcde8970a94b706e567",
@@ -8,20 +8,20 @@
       "59940f346ceac0055daa2c8a5f575196828003e85e0a5cba8901b13d3d21dcae"
     ],
     "versao": {
-      "numero": "1.89",
-      "titulo": "Mensagens enviadas pelo celular no atendimento",
+      "numero": "1.90",
+      "titulo": "Empresa nas informações, fechar a conversa e foto do contato ampliada",
       "novidades": [
-        "Atendimento: o que a empresa mandar direto pelo WhatsApp do celular (ou pelo WhatsApp Web) para um cliente agora aparece também na conversa do CRM. Vale para texto, áudio, foto, vídeo, documento e figurinha.",
-        "Essas mensagens aparecem como enviadas, em azul, com o selo \"Pelo celular\" no topo do balão, para diferenciar do que foi mandado pelo CRM.",
-        "Só são registradas quando o cliente tem um atendimento em andamento. Sem atendimento aberto, nada acontece: o CRM não abre conversa e não manda nenhuma mensagem automática.",
-        "Assim como uma resposta pelo CRM, a mensagem do celular passa o atendimento para \"Aguardando cliente\"."
+        "Atendimento: a empresa vinculada ao contato agora aparece no bloco Informações, na linha Empresa, com o nome clicável (abre o cadastro da empresa) e a marcação de cliente Ativo, Inativo etc. ao lado. O bloco Empresa separado, mais abaixo no painel, saiu.",
+        "Atendimento: novo botão X no topo da conversa, ao lado do menu \"...\", que fecha a tela da conversa e volta para a lista. Ele NÃO encerra o atendimento: a conversa continua em andamento.",
+        "A tecla Esc faz o mesmo que o X. Se houver mensagem digitada ou anexo ainda não enviado, o Esc não fecha, para não perder o que foi escrito.",
+        "Atendimento: clicar na foto do contato (no topo da conversa ou no painel do cliente) abre a foto em tamanho maior, com zoom pela roda do mouse. Quando o contato não tem foto (só as iniciais), nada acontece."
       ],
-      "instalador": "https://github.com/xwesleyx/crm-index-atualizacoes/releases/download/v1.89/CRMINDEX-Setup-1.89.exe",
-      "sha256": "bf5e04761f76b2e01b0269b85693765a701c25a4f968b321044f5c9c23e3ee74",
-      "tamanho": 94310786,
-      "forcar": true,
-      "publicadoEm": "2026-12-08T19:39:13.794Z"
+      "instalador": "https://github.com/xwesleyx/crm-index-atualizacoes/releases/download/v1.90/CRMINDEX-Setup-1.90.exe",
+      "sha256": "76bcd47017a1dc747caafd33e49493ca6d107c6119ca87b8ce8dbcfc5a78acc2",
+      "tamanho": 94334026,
+      "forcar": false,
+      "publicadoEm": "2026-12-08T20:37:51.747Z"
     }
   },
-  "assinatura": "C/phLXrbf3SPOd9mV8HFiqUNyGY/nqjm+OovOYDfjBOFCFHf1ef+pTBI4tsBirNN66/SP7/LJ+Orir0AZ9ItCQ=="
+  "assinatura": "VtBov3auifBtW2kEOEwGyfB0u8DJmTJetxYfZDBQ8IwQxA9SnNiqoqGb2yc0BTNHoqfXZ50VuxNXmwhZc4s2AQ=="
 }
