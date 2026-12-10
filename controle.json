@@ -1,6 +1,6 @@
 {
   "conteudo": {
-    "geradoEm": "2026-12-08T20:40:32.714Z",
+    "geradoEm": "2026-12-10T20:46:04.786Z",
     "contato": "(27) 99501-3060",
     "ativos": [
       "a91c669367b01b06dd7798b363a70d410ad93fc40df1bfcde8970a94b706e567",
@@ -8,20 +8,24 @@
       "59940f346ceac0055daa2c8a5f575196828003e85e0a5cba8901b13d3d21dcae"
     ],
     "versao": {
-      "numero": "1.90",
-      "titulo": "Empresa nas informações, fechar a conversa e foto do contato ampliada",
+      "numero": "1.91",
+      "titulo": "Busca de empresa nos cadastros, editor de imagem e avisos da equipe no atendimento",
       "novidades": [
-        "Atendimento: a empresa vinculada ao contato agora aparece no bloco Informações, na linha Empresa, com o nome clicável (abre o cadastro da empresa) e a marcação de cliente Ativo, Inativo etc. ao lado. O bloco Empresa separado, mais abaixo no painel, saiu.",
-        "Atendimento: novo botão X no topo da conversa, ao lado do menu \"...\", que fecha a tela da conversa e volta para a lista. Ele NÃO encerra o atendimento: a conversa continua em andamento.",
-        "A tecla Esc faz o mesmo que o X. Se houver mensagem digitada ou anexo ainda não enviado, o Esc não fecha, para não perder o que foi escrito.",
-        "Atendimento: clicar na foto do contato (no topo da conversa ou no painel do cliente) abre a foto em tamanho maior, com zoom pela roda do mouse. Quando o contato não tem foto (só as iniciais), nada acontece."
+        "Contatos e Oportunidades: o campo Empresa (e o Contato, na oportunidade) agora é de digitar e pesquisar — escreva parte do nome fantasia ou da razão social e escolha na lista que aparece. Setas + Enter também escolhem.",
+        "Esses campos só aceitam um item escolhido da lista: se ficar texto digitado sem escolher, aparece o aviso em vermelho e o cadastro não salva, para não gravar nome errado. Campo vazio continua valendo como \"sem empresa\"/\"sem contato\".",
+        "Novo Cliente: a busca de Empresa e Contato também não deixa mais salvar com texto digitado sem escolher um resultado.",
+        "Atendimento: o zoom da foto (roda do mouse) agora acontece exatamente no ponto onde está o cursor. Com zoom, arraste para mover a imagem; duplo clique volta ao normal.",
+        "Atendimento: novo botão \"Editar e compartilhar\" ao abrir uma foto. Dá para desenhar à mão, colocar seta, retângulo, marca-texto e texto, escolhendo a cor e a espessura, com Desfazer (Ctrl+Z) e Limpar.",
+        "Depois de editar, \"Enviar no WhatsApp desta conversa\" coloca a imagem editada como anexo na caixa de mensagem, pronta para enviar (com legenda, se quiser). Também dá para Copiar, Baixar ou usar o Compartilhar... do aparelho.",
+        "Atendimento: quando alguém é adicionado à conversa, quando o responsável muda (assumir, passar ou transferir), quando a conversa é transferida para outra fila (Suporte, Comercial...) e quando volta para a fila, aparece um aviso no meio das mensagens, com o ícone do evento, o nome de quem fez em negrito e a hora. É só para a equipe: o cliente não recebe nada no WhatsApp.",
+        "Tour de novidades: agora ele LEVA você até a tela de cada mudança (abre a tela sozinho e espera ela carregar) e destaca o lugar exato, em vez de só mostrar um aviso no meio da tela onde você estava."
       ],
-      "instalador": "https://github.com/xwesleyx/crm-index-atualizacoes/releases/download/v1.90/CRMINDEX-Setup-1.90.exe",
-      "sha256": "76bcd47017a1dc747caafd33e49493ca6d107c6119ca87b8ce8dbcfc5a78acc2",
-      "tamanho": 94334026,
-      "forcar": true,
-      "publicadoEm": "2026-12-08T20:37:51.747Z"
+      "instalador": "https://github.com/xwesleyx/crm-index-atualizacoes/releases/download/v1.91/CRMINDEX-Setup-1.91.exe",
+      "sha256": "4f6a31530ff0938207ae26ebb571e519becf22ef5a55bc58823b26d23fc874ff",
+      "tamanho": 94354510,
+      "forcar": false,
+      "publicadoEm": "2026-12-10T20:46:04.780Z"
     }
   },
-  "assinatura": "ORo4dg7+cRgSTc0x76RRnL2IKOZ7SzZkCrWCMxsfa1t9BP9Pi8U3VaqRGpPemNQkk1Pm1/0dz1GffKQjan1sDw=="
+  "assinatura": "rvKuRcVg72CdxO55Ft68P1Q4l051GXVfqXA0UVqbukkBX7EG5FO+KsZt5el1YYungdlNBFkUqfdBSgB322UTAA=="
 }
