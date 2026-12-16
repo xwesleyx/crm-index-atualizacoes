@@ -1,6 +1,6 @@
 {
   "conteudo": {
-    "geradoEm": "2026-12-10T20:46:04.786Z",
+    "geradoEm": "2026-12-16T19:16:42.505Z",
     "contato": "(27) 99501-3060",
     "ativos": [
       "a91c669367b01b06dd7798b363a70d410ad93fc40df1bfcde8970a94b706e567",
@@ -8,24 +8,52 @@
       "59940f346ceac0055daa2c8a5f575196828003e85e0a5cba8901b13d3d21dcae"
     ],
     "versao": {
-      "numero": "1.91",
-      "titulo": "Busca de empresa nos cadastros, editor de imagem e avisos da equipe no atendimento",
+      "numero": "1.92",
+      "titulo": "Cadastro de contabilidades, Agenda com anotações e tags, Atividades com áudio e WhatsApp que volta sozinho",
       "novidades": [
-        "Contatos e Oportunidades: o campo Empresa (e o Contato, na oportunidade) agora é de digitar e pesquisar — escreva parte do nome fantasia ou da razão social e escolha na lista que aparece. Setas + Enter também escolhem.",
-        "Esses campos só aceitam um item escolhido da lista: se ficar texto digitado sem escolher, aparece o aviso em vermelho e o cadastro não salva, para não gravar nome errado. Campo vazio continua valendo como \"sem empresa\"/\"sem contato\".",
-        "Novo Cliente: a busca de Empresa e Contato também não deixa mais salvar com texto digitado sem escolher um resultado.",
-        "Atendimento: o zoom da foto (roda do mouse) agora acontece exatamente no ponto onde está o cursor. Com zoom, arraste para mover a imagem; duplo clique volta ao normal.",
-        "Atendimento: novo botão \"Editar e compartilhar\" ao abrir uma foto. Dá para desenhar à mão, colocar seta, retângulo, marca-texto e texto, escolhendo a cor e a espessura, com Desfazer (Ctrl+Z) e Limpar.",
-        "Depois de editar, \"Enviar no WhatsApp desta conversa\" coloca a imagem editada como anexo na caixa de mensagem, pronta para enviar (com legenda, se quiser). Também dá para Copiar, Baixar ou usar o Compartilhar... do aparelho.",
-        "Atendimento: quando alguém é adicionado à conversa, quando o responsável muda (assumir, passar ou transferir), quando a conversa é transferida para outra fila (Suporte, Comercial...) e quando volta para a fila, aparece um aviso no meio das mensagens, com o ícone do evento, o nome de quem fez em negrito e a hora. É só para a equipe: o cliente não recebe nada no WhatsApp.",
-        "Tour de novidades: agora ele LEVA você até a tela de cada mudança (abre a tela sozinho e espera ela carregar) e destaca o lugar exato, em vez de só mostrar um aviso no meio da tela onde você estava."
+        "Clientes: nova tela Contabilidade. Cadastre os escritórios pelo CNPJ ou digitando, com contador responsável, quem cuida de cada departamento, endereço e mapa.",
+        "Empresas: novo campo Contabilidade, com opção de cadastrar uma nova na hora. O quadro Contabilidade, na tela da empresa e do cliente, mostra com quem falar.",
+        "Contabilidade: vincule várias empresas de uma vez. O sistema sugere as que têm o mesmo e-mail ou telefone da contabilidade, porque muita empresa é aberta com o contato do contador.",
+        "Contabilidade: o sistema também aponta possíveis contabilidades ainda não cadastradas, pelos contatos que se repetem em 3 ou mais empresas.",
+        "Relatórios: novo Relatório de Contabilidades, com os clientes de cada uma, os clientes sem contabilidade, as possíveis indicações e exportação em PDF.",
+        "Atendimento: quando o contato está ligado a uma empresa, o bloco Informações mostra a Contabilidade dela. Clique no nome para ver telefone, WhatsApp, mapa, contador e o responsável de cada departamento.",
+        "Atendimento: o painel do cliente mostra também as outras tarefas em aberto dele, criadas em qualquer lugar do sistema. Elas são só para consulta; concluir pelo Atendimento, só as criadas naquela conversa.",
+        "Atendimento: os quadros Relacionamento e Conversas anteriores saíram do painel do cliente.",
+        "A contabilidade da empresa aparece também nos dados da empresa dentro da tarefa e na busca do topo.",
+        "Agenda: nova aba Anotações, para o que ainda não tem data. Funciona como uma tarefa; quando você coloca uma data, ela sai das Anotações e vai para a Agenda.",
+        "Tags coloridas nas tarefas: crie as tags em Configurações > Agenda (tela nova) e marque nas tarefas. Elas aparecem na Agenda, cada uma com a sua cor.",
+        "Tarefa em execução: perto do horário (10 minutos antes), o responsável vê o botão Iniciar. A tarefa fica com a marca \"Em execução\" para toda a equipe até ser concluída.",
+        "Agenda: pare o mouse em cima de uma tarefa para ver o resumo completo: todos os responsáveis, empresas, contato, tags, horário e descrição.",
+        "Tarefas: novo campo Empresas, com nenhuma, uma ou várias. A tarefa criada em um atendimento já vem com a empresa e o contato da conversa.",
+        "Tarefas: a empresa escolhida aparece em destaque. Clique nela para ver telefone, WhatsApp, CNPJ e endereço, e use o ícone do mapa para abrir o local no Google Maps.",
+        "Atividades: agora dá para enviar um áudio no lugar do texto, pelo botão do microfone. O que você escreve fica do lado direito; o dos outros, do lado esquerdo.",
+        "Dashboard: dois quadros novos, Citações (onde a equipe citou você) e Anotações (as suas que estão em aberto).",
+        "Ao entrar no sistema, cada aviso não lido abre em um quadro ao lado da tela. Ele só sai quando você fecha ou marca como lido.",
+        "Backup: os áudios das Atividades e os anexos do Chat da equipe agora são copiados junto com o banco, em todo backup. Ao restaurar, os que faltarem voltam sozinhos.",
+        "Configurações > Agenda: lembrete de tempos em tempos, no sino, para quem tem anotações em aberto. Começa desligado; você escolhe o intervalo e o horário.",
+        "Modo escuro: a janela da tarefa e os menus que abrem nela usam as mesmas cores do resto do sistema.",
+        "Agenda no celular: na visão Lista, o nome da tarefa aparece inteiro na largura da tela, sem ficar escondido pelas outras informações.",
+        "Tarefas: agora dá para escolher mais de um responsável. Todos veem a tarefa na própria Agenda, recebem os avisos e podem alterar ou concluir.",
+        "Tarefas: nova área Atividades, onde se registra o que aconteceu (ex.: \"Cliente não estava e foi reagendado\"). Aparecem o nome de quem escreveu, a data e a hora. Em Responder, você marca uma atividade antiga, como num fórum; clicar no trecho marcado leva até ela.",
+        "Atividades: escreva @ e o nome para citar alguém. A pessoa recebe a notificação no sino e o aviso na tela, e a tarefa aparece na Agenda dela. Se não for responsável, ela vê tudo como \"Só leitura\": pode escrever nas Atividades, mas não altera, conclui nem arrasta a tarefa.",
+        "Tarefas: janela com visual novo, com as Atividades ao lado dos dados no computador e embaixo no celular. O dia e a hora do prazo aparecem inteiros, e a janela acompanha o modo escuro.",
+        "Agenda: clicar em qualquer tarefa agora abre a janela da tarefa na própria Agenda. Nas de atendimento, CRM e instalação, o link \"Abrir registro\" leva ao cadastro de origem. Os avisos de tarefa também abrem direto nela.",
+        "Agenda: em \"Nova tarefa\" dá para escolher qualquer pessoa ativa da equipe como responsável, de qualquer perfil.",
+        "Menu recolhido: clicar num ícone que tem mais opções (CRM, Clientes, Relatórios...) mostra as opções ao lado, sem expandir o menu. A tela só muda quando você escolhe uma delas.",
+        "Celular: o menu agora abre e fecha arrastando com o dedo. Da parte esquerda da tela para a direita, abre; para a esquerda, fecha. O botão ☰ continua funcionando.",
+        "Modo escuro: o menu lateral acompanha as cores do resto do sistema, em cinza escuro no lugar do azul-marinho.",
+        "Correção: o WhatsApp podia parar de funcionar com o programa ainda aberto (mais comum em servidor com acesso pela internet) e só voltava reiniciando. Agora o CRM percebe que ele parou de responder e o reinicia sozinho em poucos minutos, sem precisar ler o QR code de novo.",
+        "Segurança: o serviço do WhatsApp agora só aceita conexões do próprio computador onde o CRM está instalado, e o instalador não abre mais a porta dele (8787) no firewall. Fotos, áudios e documentos continuam abrindo normalmente em todos os computadores.",
+        "Correção: quando o Windows ou o antivírus impedia o programa do WhatsApp de abrir, o CRM parava de tentar e o WhatsApp ficava desligado até reiniciar o computador. Agora ele continua tentando sozinho, no máximo de 1 em 1 minuto.",
+        "Correção: no celular e em telas menores, abrir \"Informações do cliente\" em algumas conversas do Atendimento mostrava a mensagem \"Não foi possível carregar esta página\".",
+        "Integrações: com o serviço do WhatsApp parado, o quadro vermelho agora explica o que fazer no CRM instalado (inclusive quando o antivírus removeu o programa) e mostra o último log do serviço, em \"Detalhes do erro\"."
       ],
-      "instalador": "https://github.com/xwesleyx/crm-index-atualizacoes/releases/download/v1.91/CRMINDEX-Setup-1.91.exe",
-      "sha256": "4f6a31530ff0938207ae26ebb571e519becf22ef5a55bc58823b26d23fc874ff",
-      "tamanho": 94354510,
+      "instalador": "https://github.com/xwesleyx/crm-index-atualizacoes/releases/download/v1.92/CRMINDEX-Setup-1.92.exe",
+      "sha256": "87b10cb8143f696269c179f18082a627c2cab6c0619ab09ed5fa530b30138cdd",
+      "tamanho": 94471662,
       "forcar": false,
-      "publicadoEm": "2026-12-10T20:46:04.780Z"
+      "publicadoEm": "2026-12-16T19:16:42.503Z"
     }
   },
-  "assinatura": "rvKuRcVg72CdxO55Ft68P1Q4l051GXVfqXA0UVqbukkBX7EG5FO+KsZt5el1YYungdlNBFkUqfdBSgB322UTAA=="
+  "assinatura": "XezY9TxJ5ehZDWbdebAO1piS8fAgWFAQC1KcPPH85durHBfmpHahP5JalSBcBQuk1pi5k1PUePLOACBMaOykAA=="
 }
