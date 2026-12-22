@@ -1,6 +1,6 @@
 {
   "conteudo": {
-    "geradoEm": "2026-12-22T18:21:03.609Z",
+    "geradoEm": "2026-12-22T18:21:39.128Z",
     "contato": "(27) 99501-3060",
     "ativos": [
       "a91c669367b01b06dd7798b363a70d410ad93fc40df1bfcde8970a94b706e567",
@@ -8,19 +8,19 @@
       "59940f346ceac0055daa2c8a5f575196828003e85e0a5cba8901b13d3d21dcae"
     ],
     "versao": {
-      "numero": "1.93",
-      "titulo": "Atribuir a empresa do contato e campo de mensagem maior no celular",
+      "numero": "1.94",
+      "titulo": "Correção do WhatsApp (QR code) recusado por versão desatualizada e Atualizar agora na tela Licença",
       "novidades": [
-        "Atendimento: quando o contato não tem empresa, o bloco Informações mostra o botão Atribuir. Pesquise a empresa já cadastrada e vincule sem sair da conversa.",
-        "Atendimento no celular: os botões de anexo, áudio, emoji e nota interna ficam em cima, e o campo da mensagem ocupa a linha de baixo, ao lado do Enviar.",
-        "Atendimento no celular: o nome do contato aparece no topo da conversa. Encerrar virou um ícone vermelho e pede confirmação, para ninguém encerrar sem querer."
+        "Correção: o WhatsApp voltou a recusar a versão do WhatsApp Web usada pelo CRM (erro \"Client outdated (405)\"), e a conexão ficava em Conectando... com o aviso em vermelho. O serviço do WhatsApp foi atualizado para a versão nova. Quem já estava pareado continua pareado; se pedir QR, é só escanear de novo.",
+        "O aviso em vermelho agora orienta a chamar o suporte quando não aparece nenhuma versão nova para instalar.",
+        "Licença (usuário do suporte): quando há versão nova, o quadro Atualizações mostra o botão Atualizar agora. Funciona mesmo depois de fechar o aviso do topo da tela."
       ],
-      "instalador": "https://github.com/xwesleyx/crm-index-atualizacoes/releases/download/v1.93/CRMINDEX-Setup-1.93.exe",
-      "sha256": "55c5504546b0f9a690b7e7db2777720b038714d0a79cf2a7f0db4d0fbc089592",
-      "tamanho": 94483691,
+      "instalador": "https://github.com/xwesleyx/crm-index-atualizacoes/releases/download/v1.94/CRMINDEX-Setup-1.94.exe",
+      "sha256": "86b10c56e6ce9fd069055e1f06dc67e6ee704c2f8c4be250fc8a97e0cc52b0dd",
+      "tamanho": 81170808,
       "forcar": false,
-      "publicadoEm": "2026-12-16T20:52:19.076Z"
+      "publicadoEm": "2026-12-22T18:21:39.119Z"
     }
   },
-  "assinatura": "MbzcuSGg4E0OSKALdZLz79WWfXQMCP0+geSI+WqIRCEo5STFNde8VHjhMM968KnbB0qocNUYmPlo+0PNaO7qBA=="
+  "assinatura": "Fo8fu3vNovG4lNZDt7kyHtPns6gCxNZYRLHHeMB6cCYsQrEa8rdsVhO47f6HexcL/un7Dy5WM4Gv3tQu5P23Ag=="
 }
